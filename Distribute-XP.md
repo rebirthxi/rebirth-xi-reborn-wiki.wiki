@@ -1,4 +1,3 @@
-# Distribute XP
 Distribute XP is a system that allows you to divide the experience points that you are gaining among jobs that are not your main.
 
 ### How to use it
