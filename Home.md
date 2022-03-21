@@ -1,1 +1,1 @@
-Welcome to the rebirth-xi-reborn-wiki wiki!
+[Wiki](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Rebirth-XI-Wiki)
