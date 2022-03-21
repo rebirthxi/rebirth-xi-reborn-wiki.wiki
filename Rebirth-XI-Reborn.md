@@ -31,4 +31,6 @@
 ## Custom Content
 * [Artifact Equipment](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Artifact-Equipment)
 * [Recipes](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Recipes)
-
+* [Low Tier Augments](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Low-Tier-Augments)
+* [Mid Tier Augments](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Mid-Tier-Augments)
+* [High Tier Augments](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/High-Tier-Augments)
