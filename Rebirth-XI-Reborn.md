@@ -34,3 +34,4 @@
 * [Low Tier Augments](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Low-Tier-Augments)
 * [Mid Tier Augments](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Mid-Tier-Augments)
 * [High Tier Augments](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/High-Tier-Augments)
+* [Dynamis](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Custom-Dynamis)
