@@ -1,0 +1,1 @@
+When out of Combat, players gain a 50% movement speed buff. This buff will disappear if you receive any sort of enmity. This means that if you get aggro, you will lose the buff or if you attack something you will lose the buff.
