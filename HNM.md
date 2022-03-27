@@ -25,7 +25,7 @@ High Notorious Monsters are a broad category. This page covers the following (an
         * Bakgodek drops [Nexus Cape](https://ffxiclopedia.fandom.com/wiki/Nexus_Cape) 100% of the time.
         * Tzee Xicu drops [Nexus Cape](https://ffxiclopedia.fandom.com/wiki/Nexus_Cape) 100% of the time.
         * Zha'Dha drops [Nexus Cape](https://ffxiclopedia.fandom.com/wiki/Nexus_Cape) 100% of the time.
-    * Behemoth drops [Phantasmal Abjuration: Feet](https://ffxiclopedia.fandom.com/wiki/Phantasmal_Abjuration:_Feet)\
+    * Behemoth drops [Phantasmal Abjuration: Feet](https://ffxiclopedia.fandom.com/wiki/Phantasmal_Abjuration:_Feet)
     * Fafnir drops [Phantasmal Abjuration: Legs](https://ffxiclopedia.fandom.com/wiki/Phantasmal_Abjuration:_Legs)
     * King Behemoth drops [Hadean Abjuration: Legs](https://ffxiclopedia.fandom.com/wiki/Hadean_Abjuration:_Legs)
 
