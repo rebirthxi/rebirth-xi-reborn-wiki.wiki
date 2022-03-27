@@ -1,4 +1,3 @@
-(Implemented in Rebirth 2.0, no ported to Reborn yet)
 Dynamis on Rebirth is more Reminiscent than accurate to retail. It is a sort of hybrid mash-up of customization and classic. It is not the NEO Dynamis that exists in Retail nowadays. It is not even really like the Dynamis from the classic era. Our Dynamis is a zone, like any other, you can enter it and stay as long as you want.
 
 ## Differences from Classic Era:
