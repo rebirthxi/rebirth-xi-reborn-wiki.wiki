@@ -28,6 +28,7 @@
 * [Nexus Cape](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Nexus-Cape)
 * [Merits](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Merits)
 * [Trusts](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Trusts)
+* [Skip Commands](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Skip-Commands)
 
 ## Custom Content
 * [Artifact Equipment](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Artifact-Equipment)
