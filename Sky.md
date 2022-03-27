@@ -13,6 +13,7 @@ Note: The Einherjar papers drop because Einherjar is not implemented yet, though
         * [Hadean Abjuration: Body](https://ffxiclopedia.fandom.com/wiki/Hadean_Abjuration:_Body)
 
 ## Similarities to Classic Era:
+* All mob spawning and fight mechanics.
 * Drop pools from 2008 are respect.
     * No double drops for things like pops and papers.
     * No increased drop rates.
