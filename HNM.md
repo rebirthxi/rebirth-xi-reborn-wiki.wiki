@@ -28,7 +28,10 @@ High Notorious Monsters are a broad category. This page covers the following (an
         * Tzee Xicu drops [Nexus Cape](https://ffxiclopedia.fandom.com/wiki/Nexus_Cape) 100% of the time.
         * Zha'Dha drops [Nexus Cape](https://ffxiclopedia.fandom.com/wiki/Nexus_Cape) 100% of the time.
     * Behemoth drops [Phantasmal Abjuration: Feet](https://ffxiclopedia.fandom.com/wiki/Phantasmal_Abjuration:_Feet)
+    * Cerberus drops [Ree's Headgear](https://ffxiclopedia.fandom.com/wiki/Ree%27s_Headgear)
+    * Hydra drops [Gnadbhod's Helm](https://ffxiclopedia.fandom.com/wiki/Gnadbhod%27s_Helm)
     * Fafnir drops [Phantasmal Abjuration: Legs](https://ffxiclopedia.fandom.com/wiki/Phantasmal_Abjuration:_Legs)
+    * Khimaira drops [Zha'Go's barbut](https://ffxiclopedia.fandom.com/wiki/Zha%27Go%27s_Barbut)
     * King Behemoth drops [Hadean Abjuration: Legs](https://ffxiclopedia.fandom.com/wiki/Hadean_Abjuration:_Legs)
     * Jormungand drops
         * [Roundel Earring](https://ffxiclopedia.fandom.com/wiki/Roundel_Earring)
