@@ -20,10 +20,14 @@ High Notorious Monsters are a broad category. This page covers the following (an
     * Tzee Xicu (85 -> 95)
     * Zha'Dha (85 -> 95)
 * Some of the drop pools will vary
+    * Aspidochelone drops [Hadean Abjuration: Hands](https://ffxiclopedia.fandom.com/wiki/Hadean_Abjuration:_Hands)
     * Beastman King's
         * Bakgodek drops [Nexus Cape](https://ffxiclopedia.fandom.com/wiki/Nexus_Cape) 100% of the time.
         * Tzee Xicu drops [Nexus Cape](https://ffxiclopedia.fandom.com/wiki/Nexus_Cape) 100% of the time.
         * Zha'Dha drops [Nexus Cape](https://ffxiclopedia.fandom.com/wiki/Nexus_Cape) 100% of the time.
+    * Behemoth drops [Phantasmal Abjuration: Feet](https://ffxiclopedia.fandom.com/wiki/Phantasmal_Abjuration:_Feet)\
+    * Fafnir drops [Phantasmal Abjuration: Legs](https://ffxiclopedia.fandom.com/wiki/Phantasmal_Abjuration:_Legs)
+    * King Behemoth drops [Hadean Abjuration: Legs](https://ffxiclopedia.fandom.com/wiki/Hadean_Abjuration:_Legs)
 
 ## Similarities to Classic Era:
 * All spawning mechanics will be the same.
