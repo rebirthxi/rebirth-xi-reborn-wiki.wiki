@@ -13,7 +13,7 @@
 * [Crafting](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Crafting)
 ## Quality of Life Changes
 ### Commands
-* [AH](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/AH-Command)
+* [AH](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/!ah)
 * [Skip](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Skip-Commands)
 * [Distribute Xp](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Distribute-Xp-Command)
 * [Vendor](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Vendor-Command)
