@@ -1,4 +1,5 @@
 There will be a lot of differences in spells and abilities from their classic era counter parts. The reason for this is simple, at Rebirth, we believe that this is one area where Square Enix got "modernization" correct. Almost all of their improvements made jobs more engaging, more diverse, and overall more open to experimentation.
+
 ---
 # Spells
 
