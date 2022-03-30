@@ -13,7 +13,6 @@
 * [Crafting](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Crafting)
 ## Quality of Life Changes
 * [Distribute Xp](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Distribute-XP)
-* [Experience Gain Rate](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Experience-Gain-Rate)
 * [Field of Valor / Grounds of Valor](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/FoV-GoV)
 * [Daily BCNMs](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Daily-BCNMs)
 * [HELM Gear](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/HELM-Gear)
