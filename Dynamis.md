@@ -10,7 +10,17 @@ Dynamis on Rebirth is more Reminiscent than accurate to retail. It is a sort of 
 * 100 coins do not drop from anything other than Dynamis - Xarcabard. 
 * There are no NMs (yet) besides the Xarcabard NMs who spawn in their classic places.
 * Relic Back pieces spawn on Hydra Mobs in Dynamis - Beaucadine (since Dreamlands is disabled)
-* 
+    * BLU drops from Hydra Bard
+    * DNC drops from Hydra Thief
+    * SCH drops from Hydra Red Mage
+    * PUP drops from Hydra Beastmaster
+    * COR drops from Hydra Ranger
+* Dynamis - Xarcard NMs can also drop
+    * BLU drops from Marquis Decarabia (Bard)
+    * DNC drops from Count Raum (Thief)
+    * SCH drops from Duke Berith (Red Mage)
+    * PUP drops from Marquis Andras (Beastmaster)
+    * COR drops from Marquis Cimeries (Ranger)
 
 ## Similarities to Classic Era:
 * There are Stones!
