@@ -14,7 +14,7 @@
 ## Quality of Life Changes
 ### Commands
 * [Auction House](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/!ah)
-* [Skip](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Skip-Commands)
+* [Skip](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/!skip)
 * [Distribute Xp](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Distribute-Xp-Command)
 * [Vendor](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Vendor-Command)
 ### Other
