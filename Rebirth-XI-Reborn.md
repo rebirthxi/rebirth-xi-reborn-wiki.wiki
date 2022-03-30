@@ -10,6 +10,7 @@
 * [Nyzul Isle](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Nyzul-Isle)
 * [Salvage](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Salvage)
 * [Spells / Abilities / Weapon Skills / Merits](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Spells,-Abilities,-Weapon-Skills,-and-Merits)
+* [Crafting](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Crafting)
 ## Quality of Life Changes
 * [Distribute Xp](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Distribute-XP)
 * [Experience Gain Rate](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Experience-Gain-Rate)
@@ -21,7 +22,7 @@
 * [Races](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Race)
 * [Jobs](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Jobs-Quality-of-Life)
 * [Out of Combat Movement](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Out-of-Combat-Movement)
-* [Crafting](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Crafting)
+* [Crafting](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Crafting-Quality-Of-Life)
 * [Skill Ups](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Skill-Ups)
 * [Chocobo Digging](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Chocobo-Digging)
 * [Vendor Command](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Vendor-Command)
