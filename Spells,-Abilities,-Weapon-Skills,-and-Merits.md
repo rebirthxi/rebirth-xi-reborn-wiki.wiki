@@ -6,10 +6,12 @@ There will be a lot of differences in spells and abilities from their classic er
 * Spells will have their modern mana costs.
     * Except Tier 1 Black Mage nukes
 * Spells will have their modern recasts.
+* Scholar spells are stocked at Brave Ox since WotG is closed.
 
 ### Similarities to Classic Era:
 * Tier 1 Black Mage nukes will have a classic era mana cost.
     * They were toxically abusable otherwise (and still kinda are, but less so).
+* Gravity will have the fixed base of 50% that it did in the classic era.
 
 # Abilities
 
