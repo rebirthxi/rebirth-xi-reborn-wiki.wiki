@@ -12,12 +12,22 @@ There will be a lot of differences in spells and abilities from their classic er
 * Tier 1 Black Mage nukes will have a classic era mana cost.
     * They were toxically abusable otherwise (and still kinda are, but less so).
 
-# Abilities (Weapon Skills too)
+# Abilities
 
 ## Differences from Classic Era:
 * All numbers for abilities will be "modern bg-wiki" accurate.
 * Paladins have gained the ability to **Provoke** at level 10.
 
 ## Similarities to Classic Era:
-* Weapon skill fTP numbers and Secondary Modifiers will be classic era.
+* Whatever retail didn't touch from the classic to the modern era.
+
+# Weapon Skills
+
+## Differences from Classic Era:
+* None at the moment.
+
+## Similarities to Classic Era:
+* Weapon Skills will have classic era fTP.
+* Weapon Skills will have classic era Secondary Modifiers.
+
 
