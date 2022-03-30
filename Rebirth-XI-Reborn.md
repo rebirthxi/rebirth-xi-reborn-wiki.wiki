@@ -15,7 +15,7 @@
 ### Commands
 * [Auction House](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/!ah)
 * [Skip](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/!skip)
-* [Distribute Xp](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Distribute-Xp-Command)
+* [Distribute Xp](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/!distributexp)
 * [Vendor](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Vendor-Command)
 ### Other
 * [Field of Valor / Grounds of Valor](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/FoV-GoV)
