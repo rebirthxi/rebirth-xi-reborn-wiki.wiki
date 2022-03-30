@@ -1,17 +1,17 @@
 There will be a lot of differences in spells and abilities from their classic era counter parts. The reason for this is simple, at Rebirth, we believe that this is one area where Square Enix got "modernization" correct. Almost all of their improvements made jobs more engaging, more diverse, and overall more open to experimentation.
-
+---
 # Spells
 
 ## Differences from Classic Era:
 * Spells will have their modern mana costs.
     * Except Tier 1 Black Mage nukes
 * Spells will have their modern recasts.
-* What in the classic era were Merit spells are purchasable from shops (like on modern retail).
 
 ## Similarities to Classic Era:
 * Tier 1 Black Mage nukes will have a classic era mana cost.
     * They were toxically abusable otherwise (and still kinda are, but less so).
 
+---
 # Abilities
 
 ## Differences from Classic Era:
@@ -21,6 +21,7 @@ There will be a lot of differences in spells and abilities from their classic er
 ## Similarities to Classic Era:
 * Whatever retail didn't touch from the classic to the modern era.
 
+---
 # Weapon Skills
 
 ## Differences from Classic Era:
@@ -32,3 +33,9 @@ There will be a lot of differences in spells and abilities from their classic er
 ---
 # Merits
 
+## Differences from Classic Era:
+* Merits will match the modern era.
+* "Merit Spell" acquisition will match the modern era.
+
+## Similarities to Classic Era:
+* Whatever retail didn't touch from the classic to the modern era.
