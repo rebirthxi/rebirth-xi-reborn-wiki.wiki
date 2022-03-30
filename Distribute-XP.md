@@ -21,4 +21,5 @@ Distribute XP is a system that allows you to divide the experience points that y
    * E.G., you may distribute experience points from a level 30 job to a level 31+ job. But, you cannot distribute from your level 75 job to a level 1 job.
 2. You may use level sync to bypass this restriction.
    * For example, if your main job is level 35 and you want to distribute to a level 33, you can if you level sync to someone who is below level 33.
-3. You may only distribute to 3 other jobs (maybe 4? need to check this actually... awkward...)
+3. You may only distribute to 3 other jobs.
+   * If you hit the "3" maximum, you will need to clear (setting it to 0 does not "reset" it at the moment).
