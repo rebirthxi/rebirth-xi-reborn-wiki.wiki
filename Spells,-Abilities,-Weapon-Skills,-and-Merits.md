@@ -29,5 +29,6 @@ There will be a lot of differences in spells and abilities from their classic er
 ## Similarities to Classic Era:
 * Weapon Skills will have classic era fTP.
 * Weapon Skills will have classic era Secondary Modifiers.
-
+---
+# Merits
 
