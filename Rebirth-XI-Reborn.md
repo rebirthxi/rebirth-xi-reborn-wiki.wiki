@@ -13,10 +13,10 @@
 * [Crafting](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Crafting)
 ## Quality of Life Changes
 ### Commands
-* [AH Command](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/AH-Command)
-* [Skip Commands](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Skip-Commands)
-* [Distribute Xp Command](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Distribute-Xp-Command)
-* [Vendor Command](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Vendor-Command)
+* [AH](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/AH-Command)
+* [Skip](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Skip-Commands)
+* [Distribute Xp](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Distribute-Xp-Command)
+* [Vendor](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Vendor-Command)
 ### Other
 * [Field of Valor / Grounds of Valor](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/FoV-GoV)
 * [Daily BCNMs](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Daily-BCNMs)
