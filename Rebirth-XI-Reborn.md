@@ -9,7 +9,7 @@
 * [Assault](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Assault)
 * [Nyzul Isle](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Nyzul-Isle)
 * [Salvage](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Salvage)
-* [Spells / Abilities / Merits](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Spells,-Abilities,-Weapon-Skills,-and-Merits)
+* [Spells / Abilities / Weapon Skills / Merits](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Spells,-Abilities,-Weapon-Skills,-and-Merits)
 ## Quality of Life Changes
 * [Distribute Xp](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Distribute-XP)
 * [Experience Gain Rate](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Experience-Gain-Rate)
