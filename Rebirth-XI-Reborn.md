@@ -12,7 +12,12 @@
 * [Spells / Abilities / Weapon Skills / Merits](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Spells,-Abilities,-Weapon-Skills,-and-Merits)
 * [Crafting](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Crafting)
 ## Quality of Life Changes
-* [Distribute Xp](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Distribute-XP)
+### Commands
+* [AH Command](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/AH-Command)
+* [Skip Commands](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Skip-Commands)
+* [Distribute Xp Command](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Distribute-XP)
+* [Vendor Command](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Vendor-Command)
+
 * [Field of Valor / Grounds of Valor](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/FoV-GoV)
 * [Daily BCNMs](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Daily-BCNMs)
 * [HELM Gear](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/HELM-Gear)
@@ -23,12 +28,9 @@
 * [Out of Combat Movement](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Out-of-Combat-Movement)
 * [Crafting](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Crafting-Quality-Of-Life)
 * [Rates for Experience / Skill / Gil / and more](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Rates-(Experience,-Skill,-Gil,-etc...))
-* [Vendor Command](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Vendor-Command)
-* [AH Command](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/AH-Command)
 * [Nexus Cape](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Nexus-Cape)
 * [Merits](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Merits)
 * [Trusts](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Trusts)
-* [Skip Commands](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Skip-Commands)
 
 ## Custom Content
 * [Artifact Equipment](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Artifact-Equipment)
