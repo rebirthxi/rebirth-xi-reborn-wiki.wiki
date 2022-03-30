@@ -9,6 +9,7 @@
 * [Assault](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Assault)
 * [Nyzul Isle](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Nyzul-Isle)
 * [Salvage](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Salvage)
+* [Spells / Abilities / Merits](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Spells-Abilities-Merits)
 ## Quality of Life Changes
 * [Distribute Xp](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Distribute-XP)
 * [Experience Gain Rate](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Experience-Gain-Rate)
@@ -19,7 +20,6 @@
 * [Mythic Weapons](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Mythic-Weapons)
 * [Races](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Race)
 * [Jobs](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Job)
-* [Spells / Abilities / Merits](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Spells-Abilities-Merits)
 * [Out of Combat Movement](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Out-of-Combat-Movement)
 * [Crafting](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Crafting)
 * [Skill Ups](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Skill-Ups)
