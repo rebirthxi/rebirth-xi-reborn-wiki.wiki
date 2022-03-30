@@ -7,6 +7,7 @@ There has been very little effort to revert the modern era crafting system.
     * We've always loved this little "rumor", so we keep it around.
 * All recipes will match modern era.
     * You may not be able to get materials from them if they come from modern zones (so don't ask).
+* Crafting Kits are available from Guild Merchants.
 
 ## Similarities to Classic Era:
 * Whatever retail didn't touch from the classic to the modern era.
