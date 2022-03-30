@@ -17,7 +17,7 @@
 * [Skip Commands](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Skip-Commands)
 * [Distribute Xp Command](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Distribute-XP)
 * [Vendor Command](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Vendor-Command)
-
+### Other
 * [Field of Valor / Grounds of Valor](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/FoV-GoV)
 * [Daily BCNMs](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Daily-BCNMs)
 * [HELM Gear](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/HELM-Gear)
