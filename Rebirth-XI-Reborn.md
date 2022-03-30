@@ -19,6 +19,7 @@
 * [Mythic Weapons](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Mythic-Weapons)
 * [Races](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Race)
 * [Jobs](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Job)
+* [Spells / Abilities / Merits](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Spells-Abilities-Merits)
 * [Out of Combat Movement](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Out-of-Combat-Movement)
 * [Crafting](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Crafting)
 * [Skill Ups](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Skill-Ups)
