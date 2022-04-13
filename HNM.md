@@ -39,7 +39,7 @@ High Notorious Monsters are a broad category. This page covers the following (an
         * [Karasutengu kogake](https://ffxiclopedia.fandom.com/wiki/Karasutengu)
         * [Hermes Sandals](https://ffxiclopedia.fandom.com/wiki/Hermes%27_Sandals)
     * Tiamat drops
-        * [Karasutengu Kogake](https://ffxiclopedia.fandom.com/wiki/Karasutengu)
+        * [Brave Grip](https://ffxiclopedia.fandom.com/wiki/Brave_Grip)
         * [White Tathlum](https://ffxiclopedia.fandom.com/wiki/White_Tathlum)
         * [Black Tathlum](https://ffxiclopedia.fandom.com/wiki/Black_Tathlum)
         * [Tiercel Necklace](https://ffxiclopedia.fandom.com/wiki/Tiercel_Necklace)
