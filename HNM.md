@@ -11,7 +11,7 @@ High Notorious Monsters are a broad category. This page covers the following (an
 * Fafnir / Nidhog
 * Hydra
 * Jormungand
-* Khimara
+* Khimaira
 * King Vinegarroon
 * Tiamat
 * Vrtra
