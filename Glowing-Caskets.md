@@ -5,7 +5,7 @@ Glowing Caskets are caskets that spawn in certain zones that have various lights
 Glowing Caskets are spawned by killing a monster in a zone that has lights. No matter what, you have a base chance of 20% to get a Glowing Casket on any kill. In addition, at midnight every night you will also receive a bonus opening chance of 60% to get chests. So, at the start of every **real life** day, you should have 80% chance total to get a Glowing Casket on a kill in a lights zone. There is one more bonus, if you fail to open a chest, you receive a +5% chance to spawn a Casket. This failure-to-open bonus is cumulative. So, if you continually fail to open, you will eventually hit a 100% spawn chance! However, as soon as you successfully open a casket, the failure bonus returns to 0%.
 
 ## Opening Caskets
-Caskets can be opened by first clicking on them to gauge your chance to open. This represent a 10 - 90% chance that you will be able to open the chest. Each player in the party will get a different chance, so you'll want the person with the highest chance to try and open the chest. If you are solo, you may skip this step and just try to open it right away. In order to open a Glowing Casket, you simply trade it 100 gil. 
+Caskets can be opened by first clicking on them to gauge your chance to open. This chance will be set upon clicking anywhere from 10 - 90% chance. Each player in the party will get a different chance, so you'll want the person with the highest chance to try and open the chest. If you are solo, you may skip this step and just try to open it right away. In order to open a Glowing Casket, you simply trade it 100 gil. 
 
 
 **Not yet implemented opening mechanics:**
