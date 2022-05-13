@@ -37,13 +37,13 @@
    * Breeze Gorget
    * Light Gorget
    * Shadow Gorget
-* **Fotia Belt**
+* **Hachirin-no-obi**
    * Light Crystal
-   * Flame Belt
-   * Aqua Belt
-   * Snow Belt
-   * Thunder Belt
-   * Soil Belt
-   * Breeze Belt
-   * Light Belt
-   * Shadow Belt
+   * Korin Obi
+   * Anrin Obi
+   * Karin Obi
+   * Hyorin Obi
+   * Furin Obi
+   * Dorin Obi
+   * Rairin Obi
+   * Suirin Obi
