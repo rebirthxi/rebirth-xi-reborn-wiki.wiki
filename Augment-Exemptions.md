@@ -9,12 +9,12 @@ The augment system typically only allows you to augment items that are not RARE 
 
 ## Cost
 The cost break down is as followings:
-1. 25
-2. 50
-3. 100
-4. 200
-5. 400
-   * 6+ are all 400 and the price no longer increases
+* 25 for your first one
+* 50 for your second one
+* 100 for your third one
+* 200 for your fourth one
+* 400 for all others after the fourth
+
 
 ## Commands
 You may use the following command to get a list of item IDs of the items you have augmented.
