@@ -21,3 +21,6 @@ You may use the following command to get a list of item IDs of the items you hav
 * !exemptions
 
 These item IDs can then be used on ffxiah.com to see what the item's actual name is.
+
+## Long Time Players
+Players from the original version of Rebirth 2.0 will have some exemptions that do not show up on the list. These are fine and can stay here until you want to cleanse, when that happens, please speak with Melfie to get yourself situated properly so you can re-augment it after it is cleansed.
