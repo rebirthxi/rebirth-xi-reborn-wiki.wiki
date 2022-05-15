@@ -43,5 +43,6 @@
 * [Mid Tier Augments](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Mid-Tier-Augments)
 * [High Tier Augments](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/High-Tier-Augments)
 * [Augment Exemptions](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Augment-Exemptions)
+* [Free Augment Exemptions](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Free-Augment-Exemption-List)
 * [Glowing Caskets](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Glowing-Caskets)
 * [Dynamis](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Custom-Dynamis)
