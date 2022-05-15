@@ -9,6 +9,7 @@
 * [Assault](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Assault)
 * [Nyzul Isle](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Nyzul-Isle)
 * [Salvage](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Salvage)
+* [Einherjar](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Einherjar)
 * [Spells / Abilities / Weapon Skills / Merits](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Spells,-Abilities,-Weapon-Skills,-and-Merits)
 * [Crafting](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Crafting)
 ## Quality of Life Changes
