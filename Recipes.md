@@ -28,7 +28,7 @@
    * HQ2 result from Carapace breastplate
 * **Zahak's Mail**
    * HQ2 result from Haubergeon
-* **Anatares Harness**
+* **Antares Harness**
    * HQ2 result from Scorpion Harness
 
 ## Sea Recipes
