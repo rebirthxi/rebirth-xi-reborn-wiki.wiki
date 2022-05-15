@@ -17,6 +17,12 @@
   * Separating Agent (Seedstone Crystal) (acquired from Dohdjuma in Selbina)
   * Augmented Item (must be from a Low / Mid Tier bonding recipe)
 
+* **Augment Exemption**
+  * Light Crystal
+  * Exempting Agent (Iolite Crystal) (acquired from Dohdjuma in Selbina)
+  * Rare Item to be exempted
+  * Must have the appropriate number of AugPoints (use !augpoints to see your count)
+
 ## Equipment Recipes
 * **Avalon Breastplate**
    * HQ2 result from Carapace breastplate
