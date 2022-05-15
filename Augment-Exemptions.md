@@ -1,5 +1,7 @@
 The augment system typically only allows you to augment items that are not RARE and are not EX. It is possible to get an exemption for a specific RARE item. Once an item is exempted, it is exempted FOR LIFE. And the normal augmenting recipes can be used upon it. This does not allow you to bypass the level restrictions on Mid-Tier augments. Additionally, the more items you exempt, the steeper the price becomes until it hits a maximum. 
 
+Some items are automatically exempted, please see that [list here](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Free-Augment-Exemption-List).
+
 ## How To
 1. Gain the appropriate number of AugPoints (use !augpoints to see how many you have).
    * AugPoints can be gained by selling Mid-Tier augments that you do not want to ANY npc through the standard vendor menu.
