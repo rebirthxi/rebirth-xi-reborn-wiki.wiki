@@ -9,7 +9,7 @@ Dynamis on Rebirth is more Reminiscent than accurate to retail. It is a sort of 
 * You still need Nation Rank 6 and the KI from talking to a Trailer Marking to enter.
 * 100 coins do not drop from anything other than Dynamis - Xarcabard. 
 * There are no NMs (yet) besides the Xarcabard NMs who spawn in their classic places.
-* Relic Back pieces spawn on Hydra Mobs in Dynamis - Beaucadine (since Dreamlands is disabled)
+* Relic Accessory pieces spawn on Hydra Mobs in Dynamis - Beaucadine (since Dreamlands is disabled)
     * BLU drops from Hydra Bard
     * DNC drops from Hydra Thief
     * SCH drops from Hydra Red Mage
