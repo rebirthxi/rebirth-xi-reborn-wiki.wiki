@@ -25,11 +25,20 @@
 
 ## Equipment Recipes
 * **Avalon Breastplate**
-   * HQ2 result from Carapace breastplate
+   * Smithing 95
+   * Earth Crystal
+   * Merman's Harness
+   * Carapace Breastplate +1
 * **Zahak's Mail**
-   * HQ2 result from Haubergeon
+   * Leathercraft 95
+   * Earth Crystal
+   * Haubergeon +1
+   * Royal Squire's Chainmail +2
 * **Antares Harness**
-   * HQ2 result from Scorpion Harness
+   * Bonecraft 95
+   * Earth Crystal
+   * Scorpion Harness +1
+   * Carapace Harness +1
 
 ## Sea Recipes
 #### These recipes cannot fail or break
