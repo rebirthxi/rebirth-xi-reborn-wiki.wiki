@@ -4,7 +4,7 @@ The Vendor command will allow players to access the Outpost Vendor menu (buying/
 
 **Command:** !vendor
 
-**!ah**
+**!vendor**
 * will cause a "buy/sell" menu to pop up just like you had clicked on the vendor at an Outpost.
 
 ## Caveats
