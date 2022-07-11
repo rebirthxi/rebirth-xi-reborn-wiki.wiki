@@ -29,6 +29,7 @@ Dynamis on Rebirth is more Reminiscent than accurate to Retail. It is a sort of 
     * The layout and positioning of the stones should be familiar.
     * Green Eyes heals MP.
     * Blue Eyes heals HP.
+    * Red Eyes grant full TP.
 
 ## Dreamland Dynamis:
 Disabled for the foreseeable future.
