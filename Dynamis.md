@@ -4,6 +4,7 @@ Dynamis on Rebirth is more Reminiscent than accurate to Retail. It is a sort of 
 * Dynamis is a normal zone, not a raid zone (stay as long or as short as you like).
     * There are no time extensions.
     * There is no time limit.
+* You don't need to do Dynamis in any order. As soon as you gain access you can go to Dynamis - Xarcbard.
 * Stones repop.
     * The contents of what spawns with a stone is totally random.
 * You still need Nation Rank 6 and the KI from talking to a Trailer Marking to enter.
