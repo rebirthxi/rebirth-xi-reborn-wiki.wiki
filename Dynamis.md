@@ -1,4 +1,4 @@
-Dynamis on Rebirth is more Reminiscent than accurate to Retail. It is a sort of hybrid mash-up of customization and classic. It is not the NEO Dynamis that exists in Retail nowadays. It is not even really like the Dynamis from the classic era. Our Dynamis is a zone, like any other, you can enter it and stay as long as you want.
+Dynamis on Rebirth is more Reminiscent than accurate to Retail. It is a sort of hybrid mash-up of customization and classic. It is not the NEO Dynamis that exists in Retail nowadays. It is not a battlefield like the Dynamis from the classic era. Our Dynamis is a zone, like any other, you can enter it and stay as long as you want.
 
 ## Differences from Classic Era:
 * Dynamis is a normal zone, not a raid zone (stay as long or as short as you like).
