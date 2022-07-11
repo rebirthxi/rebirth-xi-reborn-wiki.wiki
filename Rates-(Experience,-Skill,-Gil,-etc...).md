@@ -15,10 +15,7 @@
 * Starting gil: 1000
 * All mobs reward their level * 3 in gil per death.
 
-### Casket Discover Rates
-* Base Rate: 80%
-* Per Casket / Per Midnight: -5%
-    * e.g.: Your first casket of the day is 80% chance, after you find that, your next one will be 75%, after that one 70%, all the way down the floors.
+### Casket Discover Rates **(unimplemented rate)**
 * Field of Valor floors at 30%
 * Grounds of Valor floors at 20%
     * Grounds of Valor Regime reward is 2% per level with a cap of level 10.
