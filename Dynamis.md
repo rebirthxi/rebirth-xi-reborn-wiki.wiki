@@ -32,6 +32,4 @@ Dynamis on Rebirth is more Reminiscent than accurate to Retail. It is a sort of 
     * Red Eyes grant full TP.
 
 ## Dreamland Dynamis:
-Disabled for the foreseeable future.
-
-The ideal goal for the Dreamland Dynamis is to support custom Relic +1 equip that is 'top-tier'. These zones would become very high level raid zones that are entirely custom.
+Disabled until release 2 that will have "Transcendant" (renamed / re-started Relic +1 equipment). This equipment will be top-tier, and these zones would become very high level, custom raid zones that are very different from what they are now.
