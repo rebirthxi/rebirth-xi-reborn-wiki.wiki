@@ -20,7 +20,7 @@
 * [!augpoints - See Augpoints Gained](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/!augpoints)
 * [!exemptions - See your Augment Exemptions](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/!exemptions)
 ### Other
-* [Field of Valor / Grounds of Valor](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/FoV-GoV)
+* [Field of Valor / Grounds of Valor](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Fields-of-Valor-and-Grounds-of-Valor)
 * [Daily BCNMs](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Daily-BCNMs)
 * [HELM Gear](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/HELM-Gear)
 * [Auction House](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Auction-House)
