@@ -9,4 +9,4 @@ The Auction House command will allow players to access the Auction House when ap
 
 ## Caveats
 1. You can use it anytime, with no restrictions, as long as you are in a Town.
-2. You may use it in **regions** where you have completed the [Supply Run Mission](https://ffxiclopedia.fandom.com/wiki/Supply_Run_Mission) quest.
+2. You may use it in **regions** where you have completed the [Supply Run Mission](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Supply-Run-Mission) quest.
