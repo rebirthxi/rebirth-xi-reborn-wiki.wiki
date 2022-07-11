@@ -1,4 +1,4 @@
-Nexus Cape is a special cape that can be obtained from the [Beast-man Kings]()
+Nexus Cape is a special cape that can be obtained from the [Beast-man Kings](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/HNM)
 
 ## Differences from Classic Era:
 * The restrictions of where the leader can be have changed.
