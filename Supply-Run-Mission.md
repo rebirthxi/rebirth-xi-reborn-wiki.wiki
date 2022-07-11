@@ -1,0 +1,1 @@
+Granting everyone access to all the outpost warps at character creation has made this quest useless. 
