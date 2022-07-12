@@ -46,3 +46,6 @@ The Glowing Caskets will never have an "open" animation. This is annoying, but i
 * The Shrine of Ru'Avitau
 * Temple Of Uggalepih
 * Ve'Lugannon Palace
+
+## Possible Rewards
+* [This public spreadsheet](https://docs.google.com/spreadsheets/d/1Q8JJujEVgANDyMAlukP6ymo5Oa1hcYwqXc-B76KEM40/edit?usp=sharing) has a list of possible augments and their ranges based on light color.
