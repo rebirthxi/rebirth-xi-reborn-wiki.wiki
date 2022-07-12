@@ -45,7 +45,6 @@
 * [Elder Augments](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Elder-Augments) (high tier augments)
 * [Enhanced Augments](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Enhanced-Augments) (high tier augments)
 * [Free Augment Exemptions](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Free-Augment-Exemption-List)
-
 * [Transcendant Dynamis](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Transcendant-Dynamis)
 * [Elder Notorious Monsters](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Elder-Notorious-Monsters)
 
