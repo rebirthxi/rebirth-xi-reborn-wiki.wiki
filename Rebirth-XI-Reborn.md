@@ -41,7 +41,6 @@
 * [Augments General](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Augments-General)
 * [Augment Exemptions](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Augment-Exemptions)
 * [Low Tier Augments](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Low-Tier-Augments)
-* [Mid Tier Augments](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Mid-Tier-Augments)
 * [Elder Augments](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Elder-Augments) (high tier augments)
 * [Enhanced Augments](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Enhanced-Augments) (high tier augments)
 * [Free Augment Exemptions](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Free-Augment-Exemption-List)
