@@ -6,8 +6,8 @@ Some items are automatically exempted, please see that [list here](https://githu
 1. Gain the appropriate number of AugPoints (use !augpoints to see how many you have).
    * AugPoints can be gained by selling Mid-Tier augments that you do not want to ANY npc through the standard vendor menu.
 2. Head to Dohdjuma in Selbina and purchase an augment exemption item (Iolite Crystal until DAT swap is in).
-3. Use the [Augment Exemption Recipe](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Recipes) on the item.
-4. Augment the item as you normally would using the [Augment Bonding Recipe](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Recipes).
+3. Use the [Augment Exemption Recipe](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Recipes#augment-recipes) on the item.
+4. Augment the item as you normally would using the [Augment Bonding Recipe](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Recipes#augment-recipes).
 
 ## Cost
 The cost break down is as followings:
