@@ -23,6 +23,11 @@
   * Rare Item to be exempted
   * Must have the appropriate number of AugPoints (use !augpoints to see your count)
 
+* **Low-Tier Augment Gamble (3 existing low-tier augments into 1 new low-tier augment)**
+  * Dark Crystal
+  * x3 Low-Tier Augments
+  * Dohdjuma's Lucky Coin
+
 ## Equipment Recipes
 * **Avalon Breastplate**
    * Smithing 95
