@@ -8,5 +8,6 @@ There are **3 tiers** of augments
 * Low Tier ([Page Rewards](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Page-Rewards))
 * Mid Tier ([Glowing Caskets](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Glowing-Caskets))
 * High Tier
-    * Elder Augments ([Elder Notorious Monsters](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Elder-Notorious-Monsters))
     * Enhanced Augments ([Augment Forging](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Augment-Forging))
+    * Elder Augments ([Elder Notorious Monsters](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Elder-Notorious-Monsters))
+
