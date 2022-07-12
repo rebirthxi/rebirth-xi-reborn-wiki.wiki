@@ -21,45 +21,45 @@ Despite being a classic era FFXI private server, we do have trusts since we no l
 * WHM: **Kupipi** (melee/mage)
     * Kupipi remains unchanged from how LSB implemented them (ie, they should be relatively retail accurate)
 
-* RDM: Koru Moru (melee support)
+* RDM: **Koru Moru** (melee support)
     * Haste
     * Self - Refresh
     * Protect / Shells
     * Slow, Dia, Dispel, Paralyze
     * Cure, if less than 25%
     * No engage
-* RDM: King of Hearts (mage support)
+* RDM: **King of Hearts** (mage support)
     * Refresh - all
     * Protect / Shell
     * Bind, Gravity, Sleep, Stun
     * Cure, if less than 25%
     * No engage
-* BRD: Joachim (melee support)
+* BRD: **Joachim** (melee support)
     * Attack Songs
     * Haste Songs
     * Battlefield Elegy, Foe Requiem, Magic Finale
     * Cure, if less than 25%
     * No engage
-* BRD: Ulmia (mage support)
+* BRD: **Ulmia** (mage support)
     * Ballad, INT Etude
     * Foe Lullaby, Magic Finale
     * Cure, if less than 25%
     * No engage
 
 **Melee**
-* SAM: Ayame (opener)
+* SAM: **Ayame** (weaponskill opener)
     * Ayame remains unchanged from how LSB implemented them (ie, they should be relatively retail accurate)
-* DRK: Zeid II (closer, enfeebler)
+* DRK: **Zeid II** (weaponskill closer, enfeebler)
     * Aspir, Absorb-Tp, Absorb-Vit, Bio, Stun
     * Nightmare Scythe, Guillotine, Infernal Scythe
-* WAR: Iron Eater(random, best)
+* WAR: **Iron Eater** (weaponskill best, but will try to skillchain if possible)
     * Provoke, if player is less than 25%
     * Berserk, Warcry
     * Retaliation
     * Raging Rush, Sturmwind, Shield Break
 
 **Tank**
-* PLD: Curilla
+* PLD: **Curilla**
     * Cure 1-3
     * Provoke
     * Flash
