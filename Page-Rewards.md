@@ -1,4 +1,4 @@
-Page Rewards are exactly what they sound like, rewards from completing Field of Valor pages. These rewards are either lowbie equipment or Low-Tier Augments. While the equipment rewards vary from zone to zone and from page to page, the Low-Tier augments and the pool of possibilities that they draw upon do not. The only thing that varies on the Low-Tier augments is the chance to even get one and the chance to get more than one augment on a single Low-Tier roll.
+Page Rewards are exactly what they sound like, rewards from completing Field of Valor pages. These rewards are either lowbie equipment or Low-Tier Augments. While the equipment rewards vary from zone to zone and from page to page, the Low-Tier Augments and the pool of possibilities that they draw upon do not. The only thing that varies on the Low-Tier Augments is the chance to even get one and the chance to get more than one augment on a single Low-Tier roll.
 
 **East / West Ronfaure (100% drop on equipment)**
 * Page 1: Leather Bandana
