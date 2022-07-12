@@ -47,3 +47,27 @@ Page Rewards are exactly what they sound like, rewards from completing Field of 
 * Page 4: Iron Subligar
 * Page 5: Leggings 
 * Augment: 50% chance to be awarded (augments 100% / 75% for first and second rolls respectively)
+
+**East / West Sarutabaruta (100% drop on equipment)**
+* Page 1: Tunic
+* Page 2: Mitts
+* Page 3: Slacks
+* Page 4: Solea
+* Page 5: Tunic 
+* Augment: 35% chance to be awarded (augments 100% / 25% for first and second rolls respectively)
+
+**Tahrongi Canyon (66% drop on equipment)**
+* Page 1: Poet's Circlet
+* Page 2: Linen Robe
+* Page 3: Linen Cuffs
+* Page 4: Linen Slops
+* Page 5: Holly Clogs 
+* Augment: 35% chance to be awarded (augments 100% / 50% for first and second rolls respectively)
+
+**Meriphataud Mountains (45% drop on equipment)**
+* Page 1: Wool Hat
+* Page 2: Wool Robe
+* Page 3: Wool Cuffs
+* Page 4: Wool Slops
+* Page 5: Chestnut  Sabots 
+* Augment: 550% chance to be awarded (augments 100% / 75% for first and second rolls respectively)
