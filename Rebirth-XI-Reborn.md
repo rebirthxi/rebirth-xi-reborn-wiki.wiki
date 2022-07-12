@@ -40,13 +40,12 @@
 * [Recipes](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Recipes)
 * [Augments General](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Augments-General)
 * [Augment Exemptions](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Augment-Exemptions)
+* [Free Augment Exemptions](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Free-Augment-Exemption-List)
 * [Page Rewards](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Page-Rewards)
 * [Glowing Caskets](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Glowing-Caskets)
-* [Elder Augments](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Elder-Augments) (high tier augments)
-* [Enhanced Augments](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Enhanced-Augments) (high tier augments)
-* [Free Augment Exemptions](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Free-Augment-Exemption-List)
-* [Transcendant Dynamis](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Transcendant-Dynamis)
+* [Augment Forging](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Augment-Forging)
 * [Elder Notorious Monsters](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Elder-Notorious-Monsters)
+* [Transcendant Dynamis](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Transcendant-Dynamis)
 
 ## Customized / Changes Quests
 * [Supply Run Mission](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Supply-Run-Mission)
