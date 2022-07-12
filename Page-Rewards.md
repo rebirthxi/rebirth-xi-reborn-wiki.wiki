@@ -21,5 +21,29 @@ Page Rewards are exactly what they sound like, rewards from completing Field of 
 * Page 2: Studded Vest
 * Page 3: Studded Gloves
 * Page 4: Studded Trousers
-* Page 5: Studded Highboots 
+* Page 5: Studded Boots 
+* Augment: 50% chance to be awarded (augments 100% / 75% for first and second rolls respectively)
+
+**North / South Gustaberg (100% drop on equipment)**
+* Page 1: Brass Cap
+* Page 2: Brass Harness
+* Page 3: Brass Mittens
+* Page 4: Brass Subligar
+* Page 5: Brass Leggings 
+* Augment: 35% chance to be awarded (augments 100% / 25% for first and second rolls respectively)
+
+**Konschtat Highlands (66% drop on equipment)**
+* Page 1: Beetle Cap
+* Page 2: Beetle Harness
+* Page 3: Beetle Mittens
+* Page 4: Beetle Subligar
+* Page 5: Beetle Leggings 
+* Augment: 35% chance to be awarded (augments 100% / 50% for first and second rolls respectively)
+
+**Pashhow Marshlands (45% drop on equipment)**
+* Page 1: Padded Cap
+* Page 2: Padded Armor
+* Page 3: Iron Mittens
+* Page 4: Iron Subligar
+* Page 5: Leggings 
 * Augment: 50% chance to be awarded (augments 100% / 75% for first and second rolls respectively)
