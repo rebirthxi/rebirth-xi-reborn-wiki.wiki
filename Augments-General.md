@@ -4,5 +4,5 @@ There are **3 tiers** of augments
 * Low Tier (low level zone page rewards)
 * Mid Tier (glowing caskets)
 * High Tier
-    * Elder Augmennts (Elder Notorious Monsters)
+    * Elder Augments (Elder Notorious Monsters)
     * Enhanced Augments (Augment Forging)
