@@ -18,7 +18,7 @@ Despite being a classic era FFXI private server, we do have trusts since we no l
 
 ### Trust Details
 **Support**
-* WHM: **Kupipi** (melee/mage)
+* WHM: **Kupipi** (whitemage support)
     * Kupipi remains unchanged from how LSB implemented them (ie, they should be relatively retail accurate)
 
 * RDM: **Koru Moru** (melee support)
