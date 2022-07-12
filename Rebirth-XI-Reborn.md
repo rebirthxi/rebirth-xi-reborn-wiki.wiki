@@ -45,8 +45,8 @@
 * [Enhanced Augments](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Enhanced-Augments) (high tier augments)
 * [Free Augment Exemptions](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Free-Augment-Exemption-List)
 * [Glowing Caskets](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Glowing-Caskets)
-* [Transcend Dynamis](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Custom-Dynamis)
-* [Elder Notorious Monsters]()
+* [Transcendant Dynamis](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Transcendant-Dynamis)
+* [Elder Notorious Monsters](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Elder-Notorious-Monsters)
 
 ## Customized / Changes Quests
 * [Supply Run Mission](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Supply-Run-Mission)
