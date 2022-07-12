@@ -71,3 +71,11 @@ Page Rewards are exactly what they sound like, rewards from completing Field of 
 * Page 4: Wool Slops
 * Page 5: Chestnut  Sabots 
 * Augment: 550% chance to be awarded (augments 100% / 75% for first and second rolls respectively)
+
+**Valkurm Dunes / Buburimu Peninsula(10% drop on each listed, can drop more than one uniquely)**
+* Page 1: Seer's Crown / Eisenchaller / Noct Beret / Soil Hachimaki
+* Page 2: Seer's Tunic / Eisenbrust / Noct Doublet / Soil Gi
+* Page 3: Seer's Mitts / Eisenhentzes / Noct Gloves / Soil Tekko
+* Page 4: Seer's Slacks / Eisendiechlings / Noct Brais / Soil Sitabaki
+* Page 5: Seer's Pumps / Eisenschucs / Noct Gaiters / Soil Kyahan
+* Augment: 35% chance to be awarded (augments 100% / 65% for first and second rolls respectively)
