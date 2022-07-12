@@ -40,7 +40,7 @@
 * [Recipes](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Recipes)
 * [Augments General](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Augments-General)
 * [Augment Exemptions](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Augment-Exemptions)
-* [Low Tier Augments](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Low-Tier-Augments)
+* [Page Rewards](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Page-Rewards)
 * [Glowing Caskets](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Glowing-Caskets)
 * [Elder Augments](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Elder-Augments) (high tier augments)
 * [Enhanced Augments](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Enhanced-Augments) (high tier augments)
