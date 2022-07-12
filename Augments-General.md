@@ -3,8 +3,8 @@ Gear augmenting is at the core of a lot of the customization points of Rebirth. 
 In general, augments are only allowed on equipment that is not rare and/or exclusive. There are, however, two exceptions to this rule: [Elder Augments](), which can ONLY ever be applied to [Abjuration equipment](https://ffxiclopedia.fandom.com/wiki/Category:Abjuration) and Equipment that has been [exempted](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Augment-Exemptions). Certain tiers can also have additional rules.
 
 There are **3 tiers** of augments
-* Low Tier (low level zone Page Rewards)
-* Mid Tier (Glowing Caskets)
+* Low Tier ([Page Rewards](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Page-Rewards))
+* Mid Tier ([Glowing Caskets](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Glowing-Caskets))
 * High Tier
-    * Elder Augments (Elder Notorious Monsters)
-    * Enhanced Augments (Augment Forging)
+    * Elder Augments ([Elder Notorious Monsters](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Elder-Notorious-Monsters))
+    * Enhanced Augments ([Augment Forging](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Augment-Forging))
