@@ -17,3 +17,52 @@ Despite being a classic era FFXI private server, we do have trusts since we no l
 * Trusts scale with level.
 
 ### Trust Details
+**Support**
+* WHM: **Kupipi** (melee/mage)
+    * Kupipi remains unchanged from how LSB implemented them (ie, they should be relatively retail accurate)
+
+* RDM: Koru Moru (melee support)
+    * Haste
+    * Self - Refresh
+    * Protect / Shells
+    * Slow, Dia, Dispel, Paralyze
+    * Cure, if less than 25%
+    * No engage
+* RDM: King of Hearts (mage support)
+    * Refresh - all
+    * Protect / Shell
+    * Bind, Gravity, Sleep, Stun
+    * Cure, if less than 25%
+    * No engage
+* BRD: Joachim (melee support)
+    * Attack Songs
+    * Haste Songs
+    * Battlefield Elegy, Foe Requiem, Magic Finale
+    * Cure, if less than 25%
+    * No engage
+* BRD: Ulmia (mage support)
+    * Ballad, INT Etude
+    * Foe Lullaby, Magic Finale
+    * Cure, if less than 25%
+    * No engage
+
+**Melee**
+* SAM: Ayame (opener)
+    * Ayame remains unchanged from how LSB implemented them (ie, they should be relatively retail accurate)
+* DRK: Zeid II (closer, enfeebler)
+    * Aspir, Absorb-Tp, Absorb-Vit, Bio, Stun
+    * Nightmare Scythe, Guillotine, Infernal Scythe
+* WAR: Iron Eater(random, best)
+    * Provoke, if player is less than 25%
+    * Berserk, Warcry
+    * Retaliation
+    * Raging Rush, Sturmwind, Shield Break
+
+**Tank**
+* PLD: Curilla
+    * Cure 1-3
+    * Provoke
+    * Flash
+    * Shield Bash
+    * Sentinel
+    * Weaponskills: Curilla will weaponskill the same way that LSB implemented
