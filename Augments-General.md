@@ -2,6 +2,8 @@ Gear augmenting is at the core of a lot of the customization points of Rebirth. 
 
 In general, augments are only allowed on equipment that is not rare and/or exclusive. There are, however, two exceptions to this rule: [Elder Augments](), which can ONLY ever be applied to [Abjuration equipment](https://ffxiclopedia.fandom.com/wiki/Category:Abjuration) and Equipment that has been [exempted](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Augment-Exemptions). Certain tiers can also have additional rules.
 
+To apply an augment to an item, there are custom recipes that require no crafting skill to use and do not break. All of the purchaseble ingredients involved in these recipes can be bought from [Dohdjuma](https://ffxiclopedia.fandom.com/wiki/Dohdjuma) in [Selbina](https://ffxiclopedia.fandom.com/wiki/Selbina) for "historical" reasons.
+
 There are **3 tiers** of augments
 * Low Tier ([Page Rewards](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Page-Rewards))
 * Mid Tier ([Glowing Caskets](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Glowing-Caskets))
