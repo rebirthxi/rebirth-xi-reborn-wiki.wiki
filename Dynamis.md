@@ -22,6 +22,12 @@ Dynamis on Rebirth is more Reminiscent than accurate to Retail. It is a sort of 
     * SCH drops from Duke Berith (Red Mage)
     * PUP drops from Marquis Andras (Beastmaster)
     * COR drops from Marquis Cimeries (Ranger)
+* Difficulties of these zones:
+    * Dynamis Jeuno is the easiest of the zones. Very much meant for low-manning.
+    * City Zones are probably relatively similar to the difficulty you would remember in the Classic Era.
+    * Dynamis Beaucadine is more challenging than the cities but not by much.
+    * Dynamis Xarcard is MUCH more difficult than the Classic Era and requires good augments or good strategy.
+
 
 ## Similarities to Classic Era:
 * There are Stones!
