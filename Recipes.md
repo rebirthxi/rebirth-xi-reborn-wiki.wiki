@@ -43,7 +43,7 @@
 * **Finishing**
   * Water Crystal
   * Incomplete Augment
-  * Finishing Stone OR Low-Tier augment that matches the [requirements]() for finishing
+  * Finishing Stone OR Low-Tier augment that matches the [requirements](https://github.com/rebirthxi/rebirth-xi-reborn-wiki/wiki/Augment-Forging#finishing) for finishing
 
 ## Equipment Recipes
 * **Avalon Breastplate**
