@@ -17,7 +17,7 @@ Finally, what comes out of the augment process is NOT actually an Enhanced Augme
 
 Fragmenting is a possible byproduct from the forging process. If you have read about the forging process, you know that in forging there are stats that don't get used in the creation of the Incomplete Augment. When this happens, if two of the unselected augments are "opposites" then they can sheer off. However, only one of the two augments will actually sheer off and there is an equal chance between the two. When this augment "sheers off" it becomes an Augment Fragment.
 
-Refer to this [google sheet]() to see which augments will sheer with each other.
+Refer to this [google sheet](https://docs.google.com/spreadsheets/d/1TfZ6XenMQV7TMWQQz6i1qqjgdW-YmhnD8_UKeoHb6Z0/edit?usp=drivesdk) to see which augments will sheer with each other.
 
 ### Tempering
 
