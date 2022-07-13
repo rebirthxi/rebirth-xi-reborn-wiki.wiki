@@ -30,6 +30,21 @@
   * x3 Low-Tier Augments
   * Dohdjuma's Lucky Coin
 
+## Augment Forging (not yet implemented)
+* **Forging**
+  * Fire Crystal
+  * 2 Mid-Tier Augments with the same Number of Augments
+
+* **Tempering**
+  * Ice Crystal
+  * Incomplete Augment
+  * Augment Fragment
+
+* **Finishing**
+  * Water Crystal
+  * Incomplete Augment
+  * Finishing Stone OR Low-Tier augment that matches the [requirements]() for finishing
+
 ## Equipment Recipes
 * **Avalon Breastplate**
    * Smithing 95
