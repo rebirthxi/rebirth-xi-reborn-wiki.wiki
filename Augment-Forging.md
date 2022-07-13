@@ -1,1 +1,1 @@
-Augment Forging is the process for creating Enhance Augments. Enhanced Augments are High-Tier augments and can only be applied to level 60+ equipment.
+Augment Forging is the process for creating Enhance Augments. Essentially, Augment Forging allows you to, more or less, deliberately craft the augment that you want! However, since Enhanced Augments are High-Tier augments, and they can only be applied to level 60+ equipment.
