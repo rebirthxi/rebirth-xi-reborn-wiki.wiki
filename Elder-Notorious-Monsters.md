@@ -33,3 +33,16 @@ For a complete list of currently planned paths and drops, [see this link here](h
 ## Elder Augments
 Elder Augments are specifically meant to go on Abjuration equipment. These Augments bypass the rare/ex restriction for Low/Mid-Tier and Enhanced Augments follow. They also have access to specific, unique augments that are only available for that item. In fact, the Elder Augments are possibly unique to one specific item. For example, Martial Abjuration Body can gain Refresh, but only for that piece. This system is based on Square Enix's [Tatters and Scraps Synergy](https://www.bg-wiki.com/ffxi/Tatter_and_Scrap_Synergy) augments that originally went on Abjuration equipment.
 
+### Building Elder Augments
+Elder Augments can essentially be "built" from a combination of a blank Elder augment and a crafting recipes whose ingredients can vary. Each blank Elder augment has an associated "Guaranteed" augment and "Common" augment pool. Additionally, there is a "general" or "random" pool that all Elder Augments have access to. You can create your augment uses 0-1 "Guaranteed" augment ingredient, 0-2 "Common" augment ingredients, and 0-4 random pool augments. Still, 4 augments are the max. For example, one possible combination could be: 1 Guaranteed, 2 Common, and 1 Random; Another could be 2 Common and 2 Random; or even yet 4 Random.
+
+Note, augments in their own pools cannot stack. But common augments can stack with random augments (or guaranteed if any guaranteed augments are shared in either of the pools).
+
+The initial synthesis of with the blank augment and the combination of ingredients will yield the "base" augment. In the situation where you used 1 guaranteed, 2 common, and 1 random, you will get an Augment that has the augment from the Guaranteed pool, it will select 2 fro the common pool, and 1 from the random pool at their BASE VALUES.
+
+Now, this Augment can be applied to the item at ANY time. When applied, or in raw augment form, they can then be used in further synthesis with an Augment Increase item. This will then select a random augment on the Elder Augment or Item the Elder Augment is applied to, and increase it by 1 until max. This process can also select an augment that is ALREADY maxed. In this case, nothing will happen.
+
+### Applying Elder Augments
+Elder Augments can ONLY be applied to the Elder version of the uncursed Abjuration item. To acquire the Elder version of an Abjuration, you either need to combine the Abjuration item +1 and 1 Increase ingredient or the normal quality Abjuration and 20 Increase ingredients. Once the Elder item is obtained, the an Elder augment that corresponds with it can be applied and subsequently increased at any time using the [recipes here]().
+
+
