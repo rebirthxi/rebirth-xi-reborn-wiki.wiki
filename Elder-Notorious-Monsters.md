@@ -19,5 +19,13 @@ Suzaku
 #### Elder Byakko
 Byakko 
 
+#### Elder Kirin
+Kirin
+
+#### Popping Elder Sky Gods
+In order to pop the Elder Sky Gods, you must obtain their pop item (just like any other god). The difference is that obtaining these uses a combination of Glowing and Special Caskets, keys, and a bit of easy, fail-free crafting. Essentially it boils down to this, kill an NM and if it spawns a Casket, get the key fragment from it. Craft those key fragments together to create a special key that will open yet another Casket that will have a pop item for the god you want in it.
+
+
 ## Elder Augments
 filler
+
