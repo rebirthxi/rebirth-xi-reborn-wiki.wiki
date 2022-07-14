@@ -38,7 +38,7 @@ Elder Augments can essentially be "built" from a combination of a blank Elder au
 
 Note, augments in their own pools cannot stack. But common augments can stack with random augments (or guaranteed if any guaranteed augments are shared in either of the pools).
 
-The initial synthesis of with the blank augment and the combination of ingredients will yield the "base" augment. In the situation where you used 1 guaranteed, 2 common, and 1 random, you will get an Augment that has the augment from the Guaranteed pool, it will select 2 fro the common pool, and 1 from the random pool at their BASE VALUES.
+The initial synthesis of with the blank augment and the combination of ingredients will yield the "base" augment. In the situation where you used 1 guaranteed, 2 common, and 1 random, you will get an Augment that has the augment from the Guaranteed pool, it will select 2 from the common pool, and 1 from the random pool at their BASE VALUES.
 
 Now, this Augment can be applied to the item at ANY time. When applied, or in raw augment form, they can then be used in further synthesis with an Augment Increase item. This will then select a random augment on the Elder Augment or Item the Elder Augment is applied to, and increase it by 1 until max. This process can also select an augment that is ALREADY maxed. In this case, nothing will happen.
 
