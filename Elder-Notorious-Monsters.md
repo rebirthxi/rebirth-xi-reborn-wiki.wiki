@@ -8,19 +8,19 @@ All Elder Notorious Monsters have a flat +20 level added onto their non-Elder co
 The Elder Sky Gods all have the ability to use their 2 hours at any time and without limit during a fight; I.E. they can use their 2hr's multiple times.
 
 #### Elder Genbu
-Genbu
+Genbu filler
 
 #### Elder Seiryu
-Seiryu
+Seiryu filler
 
 #### Elder Suzaku
-Suzaku
+Suzaku filler
 
 #### Elder Byakko
-Byakko 
+Byakko filler
 
 #### Elder Kirin
-Kirin
+Kirin filler
 
 #### Popping Elder Sky Gods
 In order to pop the Elder Sky Gods, you must obtain their pop item (just like any other god). The difference is that obtaining these uses a combination of Glowing and Special Caskets, keys, and a bit of easy, fail-free crafting. Essentially it boils down to this, kill an NM and if it spawns a Casket, get the key fragment from it. Craft those key fragments together to create a special key that will open yet another Casket that will have a pop item for the god you want in it.
@@ -31,5 +31,5 @@ For a complete list of currently planned paths and drops, [see this link here](h
 
 
 ## Elder Augments
-filler
+Elder Augments are specifically meant to go on Abjuration equipment. These Augments bypass the rare/ex restriction for Low/Mid-Tier and Enhanced Augments follow. They also have access to specific, unique augments that are only available for that item. In fact, the Elder Augments are possibly unique to one specific item. For example, Martial Abjuration Body can gain Refresh, but only for that piece. This system is based on Square Enix's [Tatters and Scraps Synergy](https://www.bg-wiki.com/ffxi/Tatter_and_Scrap_Synergy) augments that originally went on Abjuration equipment.
 
