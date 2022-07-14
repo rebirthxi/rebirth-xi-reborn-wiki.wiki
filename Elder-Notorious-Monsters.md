@@ -45,4 +45,7 @@ Now, this Augment can be applied to the item at ANY time. When applied, or in ra
 ### Applying Elder Augments
 Elder Augments can ONLY be applied to the Elder version of the uncursed Abjuration item. To acquire the Elder version of an Abjuration, you either need to combine the Abjuration item +1 and 1 Increase ingredient or the normal quality Abjuration and 20 Increase ingredients. Once the Elder item is obtained, the an Elder augment that corresponds with it can be applied and subsequently increased at any time using the [recipes here]().
 
+### Random and Specific Abjuration Augments
+
+filler
 
