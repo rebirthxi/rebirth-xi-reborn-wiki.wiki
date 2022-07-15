@@ -33,7 +33,12 @@ The Elder Sky Gods all have the ability to use their 2 hours at any time and wit
 * Damage done by TP moves of Seiryu causes a partial hate reset. 
 
 #### Elder Suzaku
-Suzaku filler
+* Suzaku can Chainspell randomly.
+    * Chainspell will only last for 15 seconds.
+* Suzaku cannot be bound, gravitied, slept, or silenced.
+* Suzaku is resistant to Stun.
+* Suzaku has a high magic defense bonus natively.
+* Suzaku will not necessarily cast a spell on the person who has the most enmity.
 
 #### Elder Byakko
 Byakko filler
