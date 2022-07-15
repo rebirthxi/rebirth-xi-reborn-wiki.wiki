@@ -10,6 +10,8 @@ The Elder Sky Gods all have the ability to use their 2 hours at any time and wit
 #### Elder Genbu
 * Genbu's Invincible lasts for 1 minute.
     * Genbu attacks significantly slower while using Invincible.
+    * Gains a slight regain during Invincible.
+    * Genbu's TP moves do more damage.
 * Genbu will use Invincible when his health is divisable by 10 (but not when 100%).
 * Genbu has a pretty significant reduction of magic damage that is inverted when he is in Invincble.
 * Genbu will heal from Water damage.
