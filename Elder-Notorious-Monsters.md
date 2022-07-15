@@ -7,6 +7,8 @@ All Elder Notorious Monsters have a flat +20 level added onto their non-Elder co
 ### Sky Gods
 The Elder Sky Gods all have the ability to use their 2 hours at any time and without limit during a fight; I.E. they can use their 2hr's multiple times.
 
+You may also assume that they have at minimum, everything the non-Elder gods have unless otherwise specified.
+
 #### Elder Genbu
 * Genbu's Invincible lasts for 1 minute.
     * Genbu attacks significantly slower while using Invincible.
@@ -50,7 +52,17 @@ The Elder Sky Gods all have the ability to use their 2 hours at any time and wit
 * If a Thief is not in range of Byakko at all times, he will reset his "highest applied treasure hunter".
 
 #### Elder Kirin
-Kirin filler
+* Kirin will not stop summoning Gods.
+    * Gods summoned will be the same level and abilities as the normal Gods spawned outside, but lower total HP.
+* Will Astral Flow 4 times. Each at specific HP percentages that change every fight
+    * The percentages will be encoded in the HP percentages of the first 4 gods that he spawns.
+        * All after that will spawn at 100% HP.
+* Kirin will only spawn Gods if he is actively taking damage.
+* Kirin has a high Fast Cast.
+* Kirin have a significant Regen.
+* Kirin will be susceptable to Wind but highly resistant to all other elements.
+* Kirin will be healed by Stone elemental damage.
+
 
 #### Popping Elder Sky Gods
 In order to pop the Elder Sky Gods, you must obtain their pop item (just like any other god). The difference is that obtaining these uses a combination of Glowing and Special Caskets, keys, and a bit of easy, fail-free crafting. Essentially it boils down to this, kill an NM and if it spawns a Casket, get the key fragment from it. Craft those key fragments together to create a special key that will open yet another Casket that will have a pop item for the god you want in it.
