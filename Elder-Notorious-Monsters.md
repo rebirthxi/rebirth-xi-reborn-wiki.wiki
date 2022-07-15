@@ -41,7 +41,13 @@ The Elder Sky Gods all have the ability to use their 2 hours at any time and wit
 * Suzaku will not necessarily cast a spell on the person who has the most enmity.
 
 #### Elder Byakko
-Byakko filler
+* Byakko can Perfect Dodge randomly.
+    * On Perfect Dodge, Byakko will summon 3 weakened clones of himself that all have the same percentage HP.
+         * Byakko clones will gain a random amount of hate on a random target in the party.
+* Byakko has a high rate of triple attack and critical hit chance.
+* All Byakko TP moves have larger conal radius.
+* Byakko hates thieves and will continuously gain random amounts of enmity towards them throughout the fight.
+* If a Thief is not in range of Byakko at all times, he will reset his "highest applied treasure hunter".
 
 #### Elder Kirin
 Kirin filler
