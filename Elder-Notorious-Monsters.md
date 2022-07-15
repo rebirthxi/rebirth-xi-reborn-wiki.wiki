@@ -21,7 +21,16 @@ The Elder Sky Gods all have the ability to use their 2 hours at any time and wit
     * Tortoise Song causes an Enmity reset on Water Elementals (regardless of range) and gives a large portion of enmity for Genbu so the Water Elementals return to him.
 
 #### Elder Seiryu
-Seiryu filler
+* Can Hundred Fist randomly.
+    * Hundred Fist may only last anywhere from 10% to 90% of the original 30 seconds.
+    * Any excess Hundred Fist time from the original 30 seconds will be added on to the duration of the NEXT Hundred Fist.
+        * E.G. if the first Hundred Fist only lasts 50%, 15 seconds is added to the next one.
+        * Thus, when the next one is rolling for duration, it will last anywhere from 10% to 90% of 45s.
+        * The excess of this roll is added onto the NEXT Hundred Fist, and on and on the cycle goes.
+* Seiryu is resistant to bind and stun but NOT immune.
+* Seiryu is healed by Wind magic.
+* Dread Shriek and Dispelling Wind have a 30' range.
+* Damage done by TP moves of Seiryu causes a partial hate reset. 
 
 #### Elder Suzaku
 Suzaku filler
