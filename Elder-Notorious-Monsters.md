@@ -8,7 +8,15 @@ All Elder Notorious Monsters have a flat +20 level added onto their non-Elder co
 The Elder Sky Gods all have the ability to use their 2 hours at any time and without limit during a fight; I.E. they can use their 2hr's multiple times.
 
 #### Elder Genbu
-Genbu filler
+* Genbu's Invincible lasts for 1 minute.
+    * Genbu will not attack while using Invincible.
+* Genbu will use Invincible when his health is divisable by 10 (but not when 100%).
+* Genbu has a pretty significant reduction of magic damage that is inverted when he is in Invincble.
+* Genbu will heal from Water damage.
+* Genbu will occassionally summon a Water Elemental that will cast Water spells on him.
+    * These Water Elementals are immune to bind, gravity, and silence.
+    * Water Elementals, when casting, will cast on Genbu (instead of their hate target), if he is in range.
+    * Tortoise Song causes an Enmity reset on Water Elementals (regardless of range) and gives a large portion of enmity for Genbu so the Water Elementals return to him.
 
 #### Elder Seiryu
 Seiryu filler
